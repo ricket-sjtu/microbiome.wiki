@@ -65,6 +65,26 @@ ANCOVA是对ANOVA的扩展，包含一个或多个协变量（covariates）。
 
 ## 多元方差分析（multivariate ANOVA, MANOVA）
 
+The purpose of MANOVA is to test for significant differences in multivariate mean among more than two multivariate-normal samples.
+$$
+H_0: \mathbf{\mu_1} = \mathbf{\mu_2} = \dots = \mathbf{\mu_m}
+$$
+
+### MANOVA Test Statistic
+- In MANOVA, differences in means (__signal__) is the between-groups sum of squares and cross-product matrix.
+- Scatter within samples (__noise__) is the within-group sum of squares and cross-product matrix.
+$$
+A = SS_W^{-1}SS_B
+$$
+- And then we can evaluate the extremeness of $A$ relative to expectation when $H_0$ is true. 
+
+### Assumptions
+- Samples are independent.
+- Multivariate normality (somewhat robust unless highly skewed)
+- Equality of variance-covariance matrices
+
+<font color="red">Note: Evaluate these assumptions graphically, rather than using hypothesis testing since they tends to be too strict)</font>
+
 当应变量超过一个时，需要用到多元方差分析进行分析。
 - 可用`manova(){stats}`函数进行分析；
 - 假设检验：
