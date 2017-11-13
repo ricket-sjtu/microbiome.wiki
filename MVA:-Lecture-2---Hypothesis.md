@@ -17,9 +17,9 @@ Test statistic is simply computed based on the __Mahalanobis distance__ between 
 $$
 T^2 = \frac{n_1n_2}{n}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})^TS^{-1}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})
 $$
-where $S^*$ is the pooled covariance matrix:
+where $S$ is the pooled covariance matrix:
 $$
-S^* = \frac{(n_1-1)S_1 + (n_2-1)S_2}{n_1+n_2-2}
+S = \frac{(n_1-1)S_1 + (n_2-1)S_2}{n_1+n_2-2}
 $$
 - If $H_0$ is true, there should be no difference between the two means and $T^2 = 0$;
 - Due to random sampling, $T^2 > 0$ even if $H_0$ is true, so how large does $T^2$ need to be if we reject $H_0$?
