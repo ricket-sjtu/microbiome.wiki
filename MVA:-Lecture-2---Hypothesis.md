@@ -7,7 +7,7 @@ ___
 
 ## Hotelling's $T^2$-test
 
-The purpose of Hotelling's $T^2$-test is testing for whether there is sigiciant difference in central tendency (multivariate mean) $\mathbf{\mu_1 - \mu_2}$ between two samples with __normal distribution $\mathbf{X}_1 \sim N(\mathbf{\mu_1}, \mathbf{\Sigma_1})$__ and $\mathbf{X_2} \sim N(\mathbf{\mu_2}, \mathbf{\Sigma_2})$.
+The purpose of Hotelling's $T^2$-test is testing for whether there is sigiciant difference in central tendency (multivariate mean) $\mathbf{\mu_1 - \mu_2}$ between two samples with __normal distribution $\mathbf{X_1} \sim N(\mathbf{\mu_1}, \mathbf{\Sigma_1})$__ and $\mathbf{X_2} \sim N(\mathbf{\mu_2}, \mathbf{\Sigma_2})$.
 $$
 H_0: \mathbf{\mu_1} = \mathbf{\mu_2}
 $$
@@ -15,7 +15,7 @@ $$
 ### How to conduct the test?
 Test statistic is simply computed based on the __Mahalanobis distance__ between two sample means:
 $$
-T^2 = \frac{n_1n_2}{n}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})^TS{*-1}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})
+T^2 = \frac{n_1n_2}{n}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})^TS^{*-1}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})
 $$
 where $S^*$ is the pooled covariance matrix:
 $$
