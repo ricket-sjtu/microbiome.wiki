@@ -1,21 +1,45 @@
 # Multivariate Hypothesis Testing
 ___
 
-## Mahanobis distance
+## Mahalanobis distance
 
 
 
 ## Hotelling's $T^2$-test
 
-The purpose of Hotelling's $T^2$-test is testing for whether there is sigiciant difference in central tendency (multivariate mean) $\mathbf{\mu_1 - \mu_2}$ between two samples with __normal distribution $\mathbf{X}_1 \sim N(\mathbf{\mu_1}, \mathbf{\Sigma_1})$__.
+The purpose of Hotelling's $T^2$-test is testing for whether there is sigiciant difference in central tendency (multivariate mean) $\mathbf{\mu_1 - \mu_2}$ between two samples with __normal distribution $\mathbf{X}_1 \sim N(\mathbf{\mu_1}, \mathbf{\Sigma_1})$__ and $\mathbf{X_2} \sim N(\mathbf{\mu_2}, \mathbf{\Sigma_2})$.
 $$
 H_0: \mathbf{\mu_1} = \mathbf{\mu_2}
 $$
 
+### How to conduct the test?
+Test statistic is simply computed based on the __Mahalanobis distance__ between two sample means:
+$$
+T^2 &=& \frac{n_1n_2}{n}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})^TS*^{-1}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})
+$$
+where $S*$ is the pooled covariance matrix:
+$$
+S* = \frac{(n_1-1)S_1 + (n_2-1)S_2}{n_1+n_2-2}
+$$
+- If $H_0$ is true, there should be no difference between the two means and $T^2 = 0$;
+- Due to random sampling, $T^2 > 0$ even if $H_0$ is true, so how large does $T^2$ need to be if we reject $H_0$?
+
+#### Significance testing
+$T^2$ can be converted into an $F$ statistic under $H_0$:
+$$
+F = \frac{n-k-1}{k(n-2)}T^2 \sim F_{k, n-k-1}
+$$
+where $k$ is the number of variables and $n$ is the sample size.
+
+A significant $p$-value mean that at least one of the variables, or some combination of the variables, differs significantly between two samples.
+
+If desired, we can do _post hoc t-test_ with _type-I error correction_.
+
+
 ### Assumptions
-- The two samples have equal variance and equal covariance.
+- The two samples have equal variance-covariance matrices.
 - Both the two samples follow multivariate normal distribution.
-- The samples are independent.
+- Two samples are independent.
 
 ### Testing the assumptions
 As with the t-test, Hotelling's $T^2$-test is robust to the deviations (particularly non-normality), so a graphical approach is best, although there are specific statistical tests for each:
