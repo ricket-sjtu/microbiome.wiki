@@ -16,3 +16,5 @@ ___
 13. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-13---IA">惯量分析（Inertia analysis, IA）</a>
 14. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-14---CoIA">共惯量分析（Coinertia analysis, CoIA）</a>
 15. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-15---CCA">经典相关分析（Canonical correlation analysis, CCA）</a>
+16. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-16---FA">因子分析（Factor analysis）</a>
+17. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-17---DA">判别分析（Discriminant Analysis）</a>
