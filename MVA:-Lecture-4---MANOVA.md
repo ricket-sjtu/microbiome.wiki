@@ -78,6 +78,15 @@ A = SS_W^{-1}SS_B
 $$
 - And then we can evaluate the extremeness of $A$ relative to expectation when $H_0$ is true. 
 
+### How to evaluate the "extremeness"?
+Due to the multivariate nature, there exists no single, unique solution to "extremeness":
+- __Pillai's trace__: $\sum \frac{1}{1+\lambda_k}$, which is the R default, and commonly said to be most robust;
+- __Wilks' $\Lambda$__: $\prod \frac{1}{1+\lambda_k}$;
+- __Hotelling-Lawley trace__: $\sum \lambda_k$;
+- __Roy's largest root__: $\frac{\lambda_{max}}{1+\lambda_{max}}$
+
+<font color="red">In all of the above equations, $\lambda_i$s are the eigenvalues of the matrix $A$. 
+
 ### Assumptions
 - Samples are independent.
 - Multivariate normality (somewhat robust unless highly skewed)
