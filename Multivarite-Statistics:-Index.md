@@ -8,7 +8,7 @@ ___
 5. 多元协方差分析（Multivariate analysis of covariance, MANCOVA）
 6. 主成份分析（Principal component analysis, PCA）
 7. 主坐标分析（Principal coordinate analysis, PCoA）
-8. 多维定标分析（Multidimensionality Analysis, MDA）
+8. <a href="https://github.com/ricket-sjtu/microbiome/wiki/%E5%A4%9A%E5%85%83%E7%BB%9F%E8%AE%A1%E6%96%B9%E6%B3%95%EF%BC%9A%E5%A4%9A%E7%BB%B4%E6%A0%87%E5%BA%A6%E6%B3%95%EF%BC%88MDS%EF%BC%89">多维定标分析（Multidimensionality Analysis, MDA）</a>
 9. 对应分析（Correspondence analysis, CA）
 10. 去趋势对应分析（Detrended correspondence analysis, DCA）
 11. 冗余分析（Redundancy analysis, RDA）
