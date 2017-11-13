@@ -18,3 +18,6 @@ ___
 15. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-15---CCA">经典相关分析（Canonical correlation analysis, CCA）</a>
 16. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-16---FA">因子分析（Factor analysis）</a>
 17. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-17---DA">判别分析（Discriminant Analysis）</a>
+18. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-18---CA">聚类分析（Clustering Analysis）</a>
+19. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-19---PA">普鲁克分析（Procrustes Analysis）</a>
+20. <a href="https://github.com/ricket-sjtu/microbiome/wiki/MVA:-Lecture-20---OA">排序分析（Ordination Analysis）</a>
