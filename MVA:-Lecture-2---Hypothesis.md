@@ -15,7 +15,7 @@ $$
 ### How to conduct the test?
 Test statistic is simply computed based on the __Mahalanobis distance__ between two sample means:
 $$
-T^2 = \frac{n_1n_2}{n}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})^TS^{-1}(\bar{\mathbf{x_1}} - \bar{\mathbf{x_2}})
+T^2 = \frac{n_1n_2}{n}(\widebar{\mathbf{x_1}} - \widebar{\mathbf{x_2}})^TS^{-1}(\widebar{\mathbf{x_1}} - \widebar{\mathbf{x_2}})
 $$
 where $S$ is the pooled covariance matrix:
 $$
