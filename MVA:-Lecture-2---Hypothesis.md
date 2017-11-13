@@ -47,3 +47,13 @@ As with the t-test, Hotelling's $T^2$-test is robust to the deviations (particul
 - __Box's M-test__ for __unequal covariance__
 
 <font color=red>Note: These tests are best run only if you are specifically testing a hypothesis of equality of variance or covariance (especially for Box's M-test, since it is very sensitive to non-normality, so usually gives significant $p$-value)</font>.
+
+## Reporting the results of Hotelling's $T^2$-test
+1. The means of all variables in the two sample (possibly in a table if many; may also want to display data graphically)
+2. The test name
+3. The value of the $T^2$ statistic
+4. The $F$-statistic and its two degrees of freedom values
+5. The $p$-value
+
+Here is an example:
+> Temperature and chlorophyll content did NOT differ significantly between the two habitats (Hotelling's $T^2$-test: $T^2=3.41$, $F(1, 79)=1.76$, $p=0.23$)
