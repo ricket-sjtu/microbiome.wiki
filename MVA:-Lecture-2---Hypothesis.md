@@ -24,6 +24,10 @@ $$
 - If $H_0$ is true, there should be no difference between the two means and $T^2 = 0$;
 - Due to random sampling, $T^2 > 0$ even if $H_0$ is true, so how large does $T^2$ need to be if we reject $H_0$?
 
+#### R function
+- `ICSNP::HotellingsT2()`
+- `Hotelling::hotelling.test()`
+
 #### Significance testing
 $T^2$ can be converted into an $F$ statistic under $H_0$:
 $$
@@ -43,8 +47,8 @@ If desired, we can do _post hoc t-test_ with _type-I error correction_.
 
 ### Testing the assumptions
 As with the t-test, Hotelling's $T^2$-test is robust to the deviations (particularly non-normality), so a graphical approach is best, although there are specific statistical tests for each:
-- __Levene's test__ for __unequal variance__
-- __Box's M-test__ for __unequal covariance__
+- __Levene's test__ for __unequal variance__: `car::leveneTest()`
+- __Box's M-test__ for __unequal covariance__: `biotools::bioM()`
 
 <font color=red>Note: These tests are best run only if you are specifically testing a hypothesis of equality of variance or covariance (especially for Box's M-test, since it is very sensitive to non-normality, so usually gives significant $p$-value)</font>.
 
