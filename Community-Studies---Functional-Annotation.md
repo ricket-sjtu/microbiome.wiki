@@ -13,7 +13,7 @@ ___
 | 工具 | Marker基因 | 数据库 | 作用 |
 | --- | --- | --- | --- |
 | [PICRUST](http://picrust.github.io/picrust) | 16S | [Greengene](http://greengenes.lbl.gov) | KEGG功能预测 |
-| Tax4Fun | 16S | SILVA | KEGG功能预测 |
-| FUNGuild | ITS | UNIT/ITS2 | Guild预测 |
-| FAPROTAX | 16S | SILVA/Greengene | 生态功能预测 |
-| BugBase | 16S | Greengene | 表型分类 |
+| [Tax4Fun](http://tax4fun.gobics.de) | 16S | [SILVA](https://www.arb-silva.de) | KEGG功能预测 |
+| [FUNGuild](https://github.com/UMNFuN/FUNGuild) | ITS | [UNIT]()/[ITS2](http://its2.bioapps.biozentrum.uni-wuerzburg.de/) | Guild预测 |
+| [FAPROTAX](http://www.zoology.ubc.ca/louca/FAPROTAX) | 16S | [SILVA](https://www.arb-silva.de)/[Greengene](http://greengenes.lbl.gov) | 生态功能预测 |
+| [BugBase](https://bugbase.cs.umn.edu) | 16S | [Greengene](http://greengenes.lbl.gov) | 表型分类 |
