@@ -1,6 +1,7 @@
 # 冗余分析（Redundancy Analysis, RDA）
 ___
 
+RDA可以理解为就是约束化的主成分分析（PCA）。
 
 
 ## 应用`vegan`进行RDA分析
